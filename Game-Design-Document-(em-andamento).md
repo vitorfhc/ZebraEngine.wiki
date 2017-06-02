@@ -23,10 +23,10 @@ VoiD é um jogo sobre o conceito de vazio. A ideia surgiu de um breve contato co
 <p align="justify"> &emsp;&emsp;Things Are representa a materialidade das coisas. Como acreditamos que coisas, pessoas e situações são sólidas, como uma árvore. Seu nome vem do primeiro dos 4 extremos da compreensão (1 - Acreditar que as coisas são. 2 - Acreditar que as coisas não são. 3 - Acreditar que as coisas são e não são.  4 - Acreditar que as coisas nem são e nem não são.). Sua frase inicial é  “If a tree falls in a forest and no one is around to hear it, does it make a sound?”. </p>
 
 Esse boss tem algumas formas de ataque:
-- 1 Ataque básico: pega o X do player e, após alguns frames de antecipação, bate nele. Isso se repete algumas vezes.
-- 2 Checa se o player está no range do braço esquerdo, caso esteja, após alguns frames de antecipação, bate com ele no player, empurrando-o para baixo do braço direito, e depois esmagando-o com um golpe rápido do braço direito.
-- 3 Things Are para de se mover, bambeia no próprio lugar, soltando-se de suas raízes (esse são os frames de antecipação nesse ataque), e depois solta-se no chão, caindo de cara em busca de acertar o jogador. Esse golpe tem um tempo de recuperação enorme, deixando o player com uma janela bem grande pra bater no Boss.
-- 4 Chama treelings (árvorezinhas), que seguem player e dão dano caso toquem nele.
+- 1- Ataque básico: pega o X do player e, após alguns frames de antecipação, bate nele. Isso se repete algumas vezes.
+- 2- Checa se o player está no range do braço esquerdo, caso esteja, após alguns frames de antecipação, bate com ele no player, empurrando-o para baixo do braço direito, e depois esmagando-o com um golpe rápido do braço direito.
+- 3- Things Are para de se mover, bambeia no próprio lugar, soltando-se de suas raízes (esse são os frames de antecipação nesse ataque), e depois solta-se no chão, caindo de cara em busca de acertar o jogador. Esse golpe tem um tempo de recuperação enorme, deixando o player com uma janela bem grande pra bater no Boss.
+- 4- Chama treelings (árvorezinhas), que seguem player e dão dano caso toquem nele.
 	
 ### 2.2 - Corpsegrinder
 <p align="justify"> &emsp;&emsp; Corpsegrinder é um monstro gigante, gordo e deformado,  com traços humanos. Seu nome faz referência ao vocalista da banda Cannibal Corpse (rs). Sua frase inicial ainda está em processo de evolução. Pode-se pensar nele como uma mistura dessas referências: </p>
