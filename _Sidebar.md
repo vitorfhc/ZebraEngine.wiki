@@ -1,5 +1,5 @@
 # ZebraEngine
-* :book: [Historia](https://github.com/vitorfhc/ZebraEngine/wiki/Historia)
+* :book: [Historia](https://github.com/vitorfhc/ZebraEngine/wiki/Hist%C3%B3ria)
 * :book: [Diferencial](https://github.com/vitorfhc/ZebraEngine/wiki/Diferencial)
 * :book: [Objetivos](https://github.com/vitorfhc/ZebraEngine/wiki/Objetivos)
 * :book: [Personagens](https://github.com/vitorfhc/ZebraEngine/wiki/Personagens)
