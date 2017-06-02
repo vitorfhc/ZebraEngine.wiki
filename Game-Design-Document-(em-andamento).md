@@ -36,6 +36,7 @@ Esse boss tem algumas formas de ataque:
 <p align="justify"> &emsp;&emsp; Corpsegrinder representa o orgulho em pertencer a espécie humana, a ideia humana de ser a espécie superior no planeta (talvez seja mesmo rs) e como, por essa noção, fazemos coisas horríveis com outras espécies (e a nossa também).</p>
 
 <p align="justify"> &emsp;&emsp; Ele tem alguns ataques específicos: </p>
+
 - 1 Ataque básico: ???
 - 2 Abre a boca e de dentro saem animais deformados/estranhos. Os animais vão em direção ao player, e caso encostem nele, explodem. (Causam mais dano que treelings).
 - 3 Após alguns frames de antecipação, onde Corpsegrinder se encolhe todo, ele pula, saindo da tela. Após algum tempo, uma sombra aparece embaixo da posição do player nesse momento, aumentando rapidamente de opacidade. Corpsegrinder cai com tudo nessa posição, fazendo a tela toda tremer. (Exatamente como o ataque do Peep, de Bindings of Isaac).  Isso se repete rapidamente algumas vezes. Esse golpe tem uma recuperação lenta, deixando uma janela grande para que o player possa hitar o boss.
