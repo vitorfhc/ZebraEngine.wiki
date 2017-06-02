@@ -1,14 +1,17 @@
 
 ## 01 - Introdução
-	Se você chegou até aqui, muito obrigado. Esse projeto é importante pra mim e eu fico grato diante do apoio, empenho e valorização. c: Valeu hsuashuas
-	VoiD é um jogo sobre o conceito de vazio. A ideia surgiu de um breve contato com o conceito budista de Prajnaparamita. Segue uma versão (porcamente) sucinta da parte que me chamou atenção:
+
+Se você chegou até aqui, muito obrigado. Esse projeto é importante pra mim e eu fico grato diante do apoio, empenho e valorização. c: Valeu hsuashuas
+VoiD é um jogo sobre o conceito de vazio. A ideia surgiu de um breve contato com o conceito budista de Prajnaparamita. Segue uma versão (porcamente) sucinta da parte que me chamou atenção:
  
-	-Todas as coisas são vazias de existência inerente.
-	-Quando se diz que as coisas são vazias de existência inerente, o “vazio” e o “nada” estão inclusos.
+- Todas as coisas são vazias de existência inerente.
+- Quando se diz que as coisas são vazias de existência inerente, o “vazio” e o “nada” estão inclusos.
 	
-	Em VoiD você encarna uma personagem de nome desconhecido, que usa uma capa capuz e um lenço cobrindo seu rosto. Sua arma é uma espada que contém uma shotgun acoplada de forma engenhosa. A personagem também tem um dash/teleport estilo Hyper Light Drifter.
-	O jogo representa, de certa forma, a jornada da personagem para a realização do conceito de vazio/prajna, e cada chefão representa um obstáculo para essa realização.
-	No jogo, o jogador deverá enfrentar 5 bosses, cada um com ataques, comportamentos e significados próprios. Terá também, claro um mundo a ser explorado, que poderá ter coisas escondidas, recompensando o jogador por explorar. Os Bosses serão: Things Are, Corpsegrinder, To You With All My Love, All of Our Golden Idols e My Little Tiny Ego.
+Em VoiD você encarna uma personagem de nome desconhecido, que usa uma capa capuz e um lenço cobrindo seu rosto. Sua arma é uma espada que contém uma shotgun acoplada de forma engenhosa. A personagem também tem um dash/teleport estilo Hyper Light Drifter.
+	
+O jogo representa, de certa forma, a jornada da personagem para a realização do conceito de vazio/prajna, e cada chefão representa um obstáculo para essa realização.
+	
+No jogo, o jogador deverá enfrentar 5 bosses, cada um com ataques, comportamentos e significados próprios. Terá também, claro um mundo a ser explorado, que poderá ter coisas escondidas, recompensando o jogador por explorar. Os Bosses serão: Things Are, Corpsegrinder, To You With All My Love, All of Our Golden Idols e My Little Tiny Ego.
  
 ## 02 - Bosses
 Os bosses são, indubitavelmente, a parte mais importante do jogo. Como dito antes, cada um deles é único e tem um significado importante para a progressão da história. Serão abordados com detalhes abaixo.
