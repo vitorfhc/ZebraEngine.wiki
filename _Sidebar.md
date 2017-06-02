@@ -3,6 +3,7 @@
 * :gem:              [Diferencial](https://github.com/vitorfhc/ZebraEngine/wiki/Diferencial)
 * :zap:              [Objetivos](https://github.com/vitorfhc/ZebraEngine/wiki/Objetivos)
 * :performing_arts:  [Personagens](https://github.com/vitorfhc/ZebraEngine/wiki/Personagens)
+* :bookmark_tabs: :  [Game Design Document]()
 
 ## Marco 1 (30%)
 
