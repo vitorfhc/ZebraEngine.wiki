@@ -1,12 +1,12 @@
 # ZebraEngine
 
 
-## Marco 1 (30%) 
+## Marco 1 
 
 
 
 
-## Marco 2 (70%)
+## Marco 2 
 
 
-## Marco 3 (100%)
+## Marco 3 
