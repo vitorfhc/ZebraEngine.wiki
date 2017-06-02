@@ -15,9 +15,12 @@
 
 ### Design
 |        Nome            |           Email              |     Matricula       |
+|:----------------------:|:----------------------------:|:-------------------:|
 | Sarah Wahrhaftig       |                              |     13/0133647      |
 | Lucas Gabriel Caldeira |                              |     16/0133441      |   
+
 ### Musica
+|:-----------------------:|:---------------------------:|:-------------------:|
 |          Nome           |           Email             |     Matricula       |
 |Gabriel Andrade de Souza |                             |     16/0156599      | 
 
