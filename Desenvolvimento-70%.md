@@ -12,4 +12,4 @@
 - Refinamento do player + sprite de dash e de ataque; 
 - Refinamento do boss Things Are + sprite de ataque; 
 - Efeitos de luz; 
-- Cut scenes.
+- Cut scenes;
