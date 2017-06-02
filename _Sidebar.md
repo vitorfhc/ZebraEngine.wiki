@@ -1,8 +1,8 @@
 # ZebraEngine
-* :book: [Historia]()
-* :book: [Diferencial]()
-* :book: [Objetivos]()
-* :book: [Personagens]()
+* :book: [Historia](https://github.com/vitorfhc/ZebraEngine/wiki/Historia)
+* :book: [Diferencial](https://github.com/vitorfhc/ZebraEngine/wiki/Diferencial)
+* :book: [Objetivos](https://github.com/vitorfhc/ZebraEngine/wiki/Objetivos)
+* :book: [Personagens](https://github.com/vitorfhc/ZebraEngine/wiki/Personagens)
 
 ## Marco 1 
 
