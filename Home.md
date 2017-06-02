@@ -14,11 +14,11 @@ VoiD é um jogo single-player de hack and slash e boss fight, exclusivamente par
 ## Equipe
 
 ### Desenvolvimento :man_technologist:
-|        Nome          |           Email              |                   GitHub                       |
-|:--------------------:|:----------------------------:|:----------------------------------------------:|
-| Arthur Barbosa Diniz | [arthurbdiniz@gmail.com]()   |[@arthurbdiniz](https://github.com/arthurbdiniz)|
-| Vitor Falcão Costa   | [vitorfhcosta@gmail.com]()   |[@vitorfhc](https://github.com/vitorfhc)        |
-| Walyson Maxwel Dias  | [walysonmaxwel@hotmail.com]()|[@moorphe](https://github.com/moorphe)          |
+|        Nome          |           Email              |                   GitHub                       |                  Matricula      |
+|:--------------------:|:----------------------------:|:----------------------------------------------:|:---------------------:|
+| Arthur Barbosa Diniz | [arthurbdiniz@gmail.com]()   |[@arthurbdiniz](https://github.com/arthurbdiniz)| 15/0118457 |
+| Vitor Falcão Costa   | [vitorfhcosta@gmail.com]()   |[@vitorfhc](https://github.com/vitorfhc)        | 15/0151624 |
+| Walyson Maxwel Dias  | [walysonmaxwel@hotmail.com]()|[@moorphe](https://github.com/moorphe)          | 14/0087851|
 
 ### Design :art: 
 |        Nome            |           Email              |     Matricula       |
