@@ -2,6 +2,12 @@
 
 
 <p align="justify"> &emsp;&emsp; 
+VoiD é um jogo single-player de hack and slash e boss fight, exclusivamente para PC.
+
+É um jogo sobre o conceito de vazio, cuja ideia surgiu depois de um breve contato com a linha de ensinamentos budistas do Prajnaparamita, mais especificamente com um discurso de Sidarta Gautama que pode ser resumido sucintamente em dois pontos:
+1 - Todas as coisas são vazias de existência inerente.
+2 - Em todas essas coisas, “nada” e “vazio” também estão inclusos.
+
 </p>
 
 
