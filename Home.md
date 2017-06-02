@@ -13,4 +13,10 @@
 | Vitor Falcão Costa   | [vitorfhcosta@gmail.com]()   |[@vitorfhc](https://github.com/vitorfhc)        |
 | Walyson Maxwel Dias  | [walysonmaxwel@hotmail.com]()|[@moorphe](https://github.com/moorphe)          |
 
+### Design
+|        Nome          |           Email              |                   Matricula                      |
+
+### Musica
+|        Nome          |           Email              |                   Matricula                       |
+
 
