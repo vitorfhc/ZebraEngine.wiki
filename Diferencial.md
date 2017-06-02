@@ -2,3 +2,10 @@ Cremos que o diferencial do nosso jogo está na moldagem de uma experiencia imer
 
 
 Outro diferencial que o jogo tem é o foco em polimento. Por ser um jogo (razoavelmente) simples, o foco maior do time durante o desenvolvimento será o “fine-tunning” do jogo, para torná-lo o mais agradável e imersivo possível.
+
+## Objetivos/Personagem
+
+O objetivo do jogo é derrotar os cinco bosses/obstáculos.
+Por escolha do design, o personagem tem nome desconhecido, e rosto coberto (ao menos até o fim do jogo). Cremos que isso permita com que o jogador se veja como o personagem de fato na história, e não como mero controlador/canalizador de ações em terceiros.
+
+
