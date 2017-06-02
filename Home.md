@@ -14,9 +14,11 @@
 | Walyson Maxwel Dias  | [walysonmaxwel@hotmail.com]()|[@moorphe](https://github.com/moorphe)          |
 
 ### Design
-|        Nome          |           Email              |                   Matricula                      |
-
+|        Nome            |           Email              |     Matricula       |
+| Sarah Wahrhaftig       |                              |     13/0133647      |
+| Lucas Gabriel Caldeira |                              |     16/0133441      |   
 ### Musica
-|        Nome          |           Email              |                   Matricula                       |
+|          Nome           |           Email             |     Matricula       |
+|Gabriel Andrade de Souza |                             |     16/0156599      | 
 
 
