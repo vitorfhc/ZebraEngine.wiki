@@ -4,12 +4,12 @@
 * :zap:              [Objetivos](https://github.com/vitorfhc/ZebraEngine/wiki/Objetivos)
 * :performing_arts:  [Personagens](https://github.com/vitorfhc/ZebraEngine/wiki/Personagens)
 
-## Marco 1 30%
+## Marco 1 (30%)
 
 * :white_check_mark: [Desenvolvimento](https://github.com/vitorfhc/ZebraEngine/wiki/Desenvolvimento-30%25)
 
-## Marco 2 70%
+## Marco 2 (70%)
 * :white_check_mark: [Desenvolvimento](https://github.com/vitorfhc/ZebraEngine/wiki/Desenvolvimento-70%25)
 
-## Marco 3 100%
+## Marco 3 (100%)
 * :white_check_mark: [Desenvolvimento](https://github.com/vitorfhc/ZebraEngine/wiki/Desenvolvimento-100%25)
