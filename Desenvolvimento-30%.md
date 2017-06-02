@@ -7,5 +7,6 @@
 - Tema principal (Menu)
 
 ## Design
-- Concepção do personagem principal + sprite de correr; concepção do boss Things Are + sprite idle; weather effects (chuva, trovão, neve)
+- Concepção do personagem principal + sprite de correr; concepção do boss Things Are + sprite idle; 
+- Weather effects (chuva, trovão, neve)
 
